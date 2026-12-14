@@ -1,7 +1,6 @@
 # Painel de Status — atividade DevOps
 
-Aplicação estática de status de serviços fictícios, sem dependências externas. O objetivo é construir a infraestrutura e o fluxo de entrega, não o frontend. Node 22 recomendado; Node >= 20 aceito para desenvolvimento local. A mesma versão deve ser usada no CI e na imagem.
-
+Aplicação estática de status com obejetivo de aprendizagem e compreensão do conteudo proposto, estou com muitas duvidas mais irei aprender.
 ## Começar — este é o projeto que você entrega
 O curso está em https://github.com/virgiliojr94/modulo-devops-11; este projeto deve estar em um repositório separado na sua própria conta. Siga o [guia completo de entrega](https://github.com/virgiliojr94/modulo-devops-11/blob/main/ENTREGA.md), inclusive criação, autenticação, branch, evidências e Pull Request. Se já copiou o starter, não copie novamente por cima do seu trabalho.
 
